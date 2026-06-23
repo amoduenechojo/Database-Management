@@ -18,7 +18,7 @@ CREATE TABLE CUSTOMER (
 		EmailAddress	Char(100)	NULL,
         ReferredBy		INT			NULL,
 		CONSTRAINT		CustomerPK	PRIMARY KEY (CustomerID),
-        CONSTRAINT		RefBy_FK Foreign Key(ReferredBy) REFERENCES Customer(CustomerID)
+        CONSTRAINT		RefBy_FK Foreign Key(ReferredBy) REFERENCES CUSTOMER(CustomerID)
 			);
             
 ALTER TABLE CUSTOMER auto_increment = 1;
